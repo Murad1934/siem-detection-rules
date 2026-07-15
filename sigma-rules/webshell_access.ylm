@@ -1,0 +1,15 @@
+title: Web Shell Access Detection
+id: 4b0b2c3d-1111-2222-3333-444455556669
+status: stable
+description: Detects web shell access
+author: Murad
+logsource:
+  product: linux
+  service: webserver
+detection:
+  selection:
+    url|contains:
+      - ".php"
+      - "cmd="
+  condition: selection
+level: critical

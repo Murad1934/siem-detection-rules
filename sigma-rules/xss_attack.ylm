@@ -1,0 +1,14 @@
+title: XSS Attack Detection
+id: 9b0b2c3d-1111-2222-3333-444455556674
+status: stable
+description: Detects Cross Site Scripting attacks
+author: Murad
+logsource:
+  product: webserver
+detection:
+  selection:
+    url|contains:
+      - "<script>"
+      - "javascript:"
+  condition: selection
+level: high

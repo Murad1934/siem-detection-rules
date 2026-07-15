@@ -1,0 +1,15 @@
+title: Command Injection Detection
+id: 11b0b2c3d-1111-2222-3333-444455556676
+status: stable
+description: Detects command injection attempts
+author: Murad
+logsource:
+  product: webserver
+detection:
+  selection:
+    url|contains:
+      - ";cat"
+      - ";id"
+      - ";whoami"
+  condition: selection
+level: critical

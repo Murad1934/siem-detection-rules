@@ -1,0 +1,12 @@
+title: Directory Traversal Detection
+id: 10b0b2c3d-1111-2222-3333-444455556675
+status: stable
+description: Detects path traversal attempts
+author: Murad
+logsource:
+  product: webserver
+detection:
+  selection:
+    url|contains: "../"
+  condition: selection
+level: high

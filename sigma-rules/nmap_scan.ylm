@@ -1,0 +1,12 @@
+title: Nmap Scan Detection
+id: 3b0b2c3d-1111-2222-3333-444455556668
+status: stable
+description: Detects Nmap scanning activity
+author: Murad
+logsource:
+  product: linux
+detection:
+  selection:
+    process|contains: nmap
+  condition: selection
+level: high

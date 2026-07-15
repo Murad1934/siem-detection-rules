@@ -1,0 +1,14 @@
+title: Encoded PowerShell Detection
+id: 15b0b2c3d-1111-2222-3333-444455556680
+status: stable
+description: Detects encoded PowerShell execution
+author: Murad
+logsource:
+  product: windows
+detection:
+  selection:
+    CommandLine|contains:
+      - "-enc"
+      - "-EncodedCommand"
+  condition: selection
+level: critical

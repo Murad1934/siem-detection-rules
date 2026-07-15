@@ -1,0 +1,13 @@
+title: PHP Webshell Upload Detection
+id: 7b0b2c3d-1111-2222-3333-444455556672
+status: stable
+description: Detects PHP webshell uploads
+author: Murad
+logsource:
+  product: webserver
+detection:
+  selection:
+    url|contains: ".php"
+    method: POST
+  condition: selection
+level: critical
